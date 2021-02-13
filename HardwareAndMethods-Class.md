@@ -1,4 +1,3 @@
-# HardwareAndMethods
 The HardwareAndMethods class is the most important in our project. It contains all of the methods used to control the robot and to get sensor data. To use it, just create a new instance of HardwareAndMethods in your teleop:
 ```java
     private HardwareAndMethods robot = new HardwareAndMethods();
@@ -6,10 +5,10 @@ The HardwareAndMethods class is the most important in our project. It contains a
 We call ours `robot` in the wiki and in all of our OpModes
 
 
-### Variable Declarations
+## Variable Declarations
 The variable declaration section does exactly what it says on the tin, it declares variables. We declare these variables at the beginning of the file that way the methods can access them later. Most of these define hardware variables. They are all set to `null` because we cannot yet set them to any piece of hardware (that happens in the `init()` method) but they must be declared outside of any method so that they can be accessed by any method.
 
-#### List of Hardware variables:
+### List of Hardware variables:
 You can add, remove, or rename any of the following variables, but for these are the components of our generic robot.
 
 * 4 Mecanum wheels
@@ -51,13 +50,45 @@ You can add, remove, or rename any of the following variables, but for these are
 
 You may also see that there are a few non-hardware variables declared here. These variables are used to store sensor output, or modify the hardware in some way. TODO: create wiki pages about the various hardware and variables
 
-#### Constructor
+
+***
+
+## Methods
+### Constructor
 TODO: add information about constructor
 
-#### init
+### init()
 This function should always be placed in the `init()` function of an OpMode.
 This is where the variables declared earlier are given values. You must first give each hardware component names in the Robot Controller or Driver Controller apps (see: Configuring Robot TODO: create Configuring Robot)
 
+### mecanum()
 
+### map()
 
+### Getter Methods
+
+<details>
+<summary><b>getImuAngle()</b></summary>
+TODO: what does it do?
+</details>
+
+<details>
+<summary><b>getOdometryString()</b></summary>
+For telemetry purposes, returns a String "x: ___, y: ___" where the value after "x: " is the distance that the sideways encoder has traveled, in ticks, and the value after "y: " is the distance that the forward encoder has traveled.
+</details>
+
+<details>
+<summary><b>getOdometryX()</b></summary>
+Returns an integer value of the distance the sideways encoder has traveled in ticks.
+</details>
+
+<details>
+<summary><b>getOdometryY()</b></summary>
+Returns an integer value of the distance the forward encoder has traveled in ticks.
+</details>
+
+<details>
+<summary><b>getWheelsAreBusy()</b></summary>
+Returns `true` if any of the wheels are turning, otherwise returns `false`
+</details>
 
