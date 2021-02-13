@@ -62,6 +62,8 @@ This function should always be placed in the `init()` function of an OpMode.
 This is where the variables declared earlier are given values. You must first give each hardware component names in the Robot Controller or Driver Controller apps (see: Configuring Robot TODO: create Configuring Robot)
 
 ### mecanum()
+The mecanum method is the main way that we control the robot's motion. It takes 3 float arguments, `x`, `y`, and `r`. As you might imagine, these variables determine the speed at which each of the 4 mecanum wheels should turn. Because DcMotors only take values between 1 and -1, we use `Range.clip()` to prevent any of the values passed to `setPower()` from being greater than 1 or less than -1.
+For more information on mecanum wheels, see the mecanum wheel page.
 
 ### map()
 
