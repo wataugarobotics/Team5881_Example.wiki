@@ -7,7 +7,7 @@ private HardwareAndMethods robot = new HardwareAndMethods();
 ```
 This creates a new instance of [HardwareAndMethods](https://github.com/wataugarobotics/Team5881_Example/wiki/HardwareAndMethods) called `robot`. You may call it whatever you want, but all instances of HardwareAndMethods are called `robot` in this repository.
 
-There is another variable or set of variables declared in the beginning, button booleans. Each [toggle](https://github.com/wataugarobotics/Team5881_Example/wiki/OnePersonTeleOp#Toggles) button that you plan to use needs a `____Pressed` boolean declared in the beginning.
+There is another variable or set of variables declared in the beginning, button booleans. Each [toggle](#Toggles) button that you plan to use needs a `____Pressed` boolean declared in the beginning.
 
 ## init()
 
