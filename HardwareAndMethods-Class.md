@@ -63,9 +63,10 @@ This is where the variables declared earlier are given values. You must first gi
 
 ### mecanum()
 The mecanum method is the main way that we control the robot's motion. It takes 3 float arguments, `x`, `y`, and `r`. As you might imagine, these variables determine the speed at which each of the 4 mecanum wheels should turn. Because DcMotors only take values between 1 and -1, we use `Range.clip()` to prevent any of the values passed to `setPower()` from being greater than 1 or less than -1.
-For more information on mecanum wheels, see the mecanum wheel page.
+For more information on how mecanum wheels work, see FRC Seamonsters-2605's [mecanum wheel simulator](https://seamonsters-2605.github.io/sketches/mecanum/).
 
 ### map()
+This simple function takes an input value, a minimum & maximum input value, and a minimum & maximum output value, and returns an output value. This is useful for turning input data that falls into one range into output data that falls into another. It can also be used to convert between units of measurements. For example, in the Skystone competition we used this function to convert from ticks to a lift height. 
 
 ### Getter Methods
 
