@@ -1,7 +1,7 @@
 * [[Home|Home]]
 * [[Structure of Project]]
   * [[OnePersonTeleOp|OnePersonTeleOp]]
-  * [[HardwareAndMethods|HardwareAndMethods Class]]
+  * [[HardwareAndMethods|HardwareAndMethods]]
      * [mecanum()](https://github.com/wataugarobotics/Team5881_Example/wiki/HardwareAndMethods#mecanum())
      * [map()](https://github.com/wataugarobotics/Team5881_Example/wiki/HardwareAndMethods#map())
      * [Getter Methods](https://github.com/wataugarobotics/Team5881_Example/wiki/HardwareAndMethods-Class#Getter-methods)
