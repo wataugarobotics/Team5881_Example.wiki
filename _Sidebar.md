@@ -1,5 +1,6 @@
 * [[Home|Home]]
 * [[Structure of Project]]
+  * [[OnePersonTeleOp|OnePersonTeleOp]]
   * [[HardwareAndMethods|HardwareAndMethods Class]]
      * [mecanum()](https://github.com/Team5881_Example/wiki/HardwareAndMethods#mecanum())
      * [map()](https://github.com/Team5881_Example/wiki/HardwareAndMethods#map())
@@ -10,6 +11,6 @@
        * getOdometryY()
        * getWheelsAreBusy()
 
-  * [[OnePersonTeleOp|OnePersonTeleOp]]
+
 * Hardware
   * [[Logitech F310 | Logitech F310 Button Layout]]
