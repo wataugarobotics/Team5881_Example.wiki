@@ -2,8 +2,8 @@
 * [[Structure of Project]]
   * [[OnePersonTeleOp|OnePersonTeleOp]]
   * [[HardwareAndMethods|HardwareAndMethods]]
-     * [mecanum()](https://github.com/wataugarobotics/Team5881_Example/wiki/HardwareAndMethods#mecanum())
-     * [map()](https://github.com/wataugarobotics/Team5881_Example/wiki/HardwareAndMethods#map())
+     * [mecanum()](https://github.com/wataugarobotics/Team5881_Example/wiki/HardwareAndMethods#mecanum)
+     * [map()](https://github.com/wataugarobotics/Team5881_Example/wiki/HardwareAndMethods#map)
      * [Getter Methods](https://github.com/wataugarobotics/Team5881_Example/wiki/HardwareAndMethods#Getter-methods)
        * getImuAngle()
        * getOdometryString()
