@@ -1,1 +1,1 @@
-Hey! Thanks for reading our wiki. If you see anything inaccurate feel free to send me a message on Discord: 12buntu#8583
+Hey! Thanks for reading our wiki. If you see anything inaccurate feel free to send me a message on Discord: 12buntu#8563
