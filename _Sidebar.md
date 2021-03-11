@@ -14,3 +14,5 @@
 
 * Hardware
   * [[Logitech F310 Gamepad | Logitech F310 Button Layout]]
+
+* [[External Resources | External Resources]]
